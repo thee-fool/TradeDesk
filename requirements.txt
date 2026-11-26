@@ -1,0 +1,13 @@
+# Week 1 (Colab already has numpy, pandas, matplotlib; notebooks install the rest automatically)
+numpy
+pandas>=2.0
+matplotlib>=3.5
+yfinance>=0.2.48
+ta
+mplfinance
+tabulate          # contest leaderboard formatting
+jupyter
+# tools/ (mentors only)
+nbformat
+nbclient
+ipykernel
