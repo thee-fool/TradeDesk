@@ -2,6 +2,7 @@
 
 Learning materials for the **TradeDesk** guided project: 3 weeks of concepts, then 2 weeks building a multi-agent LLM trading desk in LangGraph, on free APIs and free data.
 
+> ⚠️ Research and education only. Everything here is backtests and paper trading. Not financial advice; no real money.
 
 ## The course
 
@@ -68,38 +69,6 @@ tradedesk-course/
 │   └── set_github_user.py        # fix the Colab badge links
 └── .github/workflows/notebooks.yml
 ```
-
-## For mentors
-
-**First-time setup.** Create the repo on GitHub, then point the Colab badges at it:
-
-```bash
-python tools/set_github_user.py <your-github-user-or-org>
-git add -A && git commit -m "Set Colab links" && git push
-```
-
-The repo must be **public** for Colab badges to open without sign-in. If you keep it private, mentees need access and open notebooks via Colab's GitHub tab with "include private repos" ticked.
-
-**Editing notebooks.** Edit only `week*/notebooks/solutions/*.ipynb`. Wrap answers in markers:
-
-```python
-# TODO: daily returns
-# BEGIN SOLUTION: returns = None
-returns = close.pct_change()
-# END SOLUTION
-```
-
-then regenerate the student notebooks:
-
-```bash
-python tools/make_student_versions.py
-```
-
-CI checks that student notebooks are in sync, that every solution notebook runs top to bottom, and that the contest scorer works.
-
-**Data.** Notebooks download with `yfinance` and cache CSVs in `data/` (gitignored). If a download fails they fall back to labelled synthetic prices, so a session never stalls on Yahoo being down. Tell mentees to rerun with internet before trusting any number.
-
-**Teaching approach.** Start each session with a 5-minute demo of the finished thing; live-code instead of slides and make mistakes out loud; one running example (AAPL) all week; a "spot the bug" segment every session; pods of 3–4 mixing stronger and weaker coders; core task + stretch goal in every assignment.
 
 ## License
 
