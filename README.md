@@ -31,8 +31,8 @@ Prerequisites: you can write a basic Python program. No finance or AI background
 Python 3.10+:
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USER/tradedesk-course.git
-cd tradedesk-course
+git clone https://github.com/thee-fool/TradeDesk.git
+cd TradeDesk
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 jupyter lab
@@ -41,38 +41,39 @@ jupyter lab
 ## Repository layout
 
 ```
-tradedesk-course/
+TradeDesk/
 ├── README.md
+├── LICENSE                       # MIT (code)
+├── LICENSE-CONTENT.md            # CC BY 4.0 (written material)
 ├── requirements.txt
-├── week1/
-│   ├── README.md                 # path through the week, session plan, links
-│   ├── theory/                   # read before each session
-│   │   ├── 01_python_refresher.md
-│   │   ├── 02_how_markets_work.md
-│   │   ├── 03_pandas_for_market_data.md
-│   │   ├── 04_technical_indicators.md
-│   │   ├── 05_signals_backtesting_metrics.md
-│   │   ├── 06_git_and_github.md
-│   │   └── glossary.md
-│   ├── notebooks/                # fill-in-the-blank (# TODO) versions: open these
-│   │   ├── 01_python_refresher.ipynb
-│   │   ├── 02_pandas_and_market_data.ipynb
-│   │   ├── 03_technical_indicators.ipynb
-│   │   ├── 04_backtesting.ipynb
-│   │   ├── 05_week1_assignment.ipynb
-│   │   └── solutions/            # complete versions (source of truth)
-│   ├── assignment.md
-│   ├── quiz.md
-│   └── contest/                  # optional strategy contest + scorer
-├── tools/
-│   ├── make_student_versions.py  # solutions -> TODO notebooks
-│   └── set_github_user.py        # fix the Colab badge links
-└── .github/workflows/notebooks.yml
+└── week1/
+    ├── README.md                 # path through the week, session plan, links
+    ├── theory/                   # read before each session
+    │   ├── 01_python_refresher.md
+    │   ├── 02_how_markets_work.md
+    │   ├── 03_pandas_for_market_data.md
+    │   ├── 04_technical_indicators.md
+    │   ├── 05_signals_backtesting_metrics.md
+    │   ├── 06_git_and_github.md
+    │   └── glossary.md
+    ├── notebooks/                # fill-in-the-blank (# TODO) versions: open these
+    │   ├── 01_python_refresher.ipynb
+    │   ├── 02_pandas_and_market_data.ipynb
+    │   ├── 03_technical_indicators.ipynb
+    │   ├── 04_backtesting.ipynb
+    │   ├── 05_week1_assignment.ipynb
+    │   └── solutions/            # complete versions (mentors keep both in sync)
+    ├── assignment.md
+    ├── quiz.md
+    └── videos.md                 # reference YouTube videos
 ```
 
 ## License
 
-Add a license before making the repository public (e.g. MIT for code and CC BY 4.0 for the written material).
+- **Code** (Python files and the code cells in the notebooks) is under the [MIT License](LICENSE).
+- **Written material** (theory pages, READMEs, assignment, quiz and the text in the notebooks) is under [CC BY 4.0](LICENSE-CONTENT.md).
+
+© 2026 Aditya Patel. You're welcome to reuse and adapt it with credit.
 
 ## Citation
 

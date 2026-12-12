@@ -73,7 +73,7 @@ Five questions for the end-of-week check (≈10 min), on look-ahead bias, the Sh
 
 <details><summary>Answer</summary>
 
-**B.** The best of 80 tries is biased upward by luck (overfitting). Only an untouched out-of-sample period tells you what to expect. This is the logic behind the contest's hidden period and TradeDesk's post-cutoff test.
+**B.** The best of 80 tries is biased upward by luck (overfitting). Only an untouched out-of-sample period tells you what to expect. This is the logic behind testing on unseen data and TradeDesk's post-cutoff test.
 
 </details>
 

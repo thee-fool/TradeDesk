@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded market data and local secrets
+*.csv
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

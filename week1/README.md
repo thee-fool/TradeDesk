@@ -28,10 +28,9 @@ For each session: skim the **theory** before (≈15 min), work through the **not
 | 3b | Signals, backtesting, metrics | [05_signals_backtesting_metrics](theory/05_signals_backtesting_metrics.md) | [04_backtesting.ipynb](notebooks/04_backtesting.ipynb) | 75 min |
 | 3c | Git and GitHub | [06_git_and_github](theory/06_git_and_github.md) | n/a | 10 min |
 | ★ | **Assignment** | [assignment.md](assignment.md) | [05_week1_assignment.ipynb](notebooks/05_week1_assignment.ipynb) | 3–4 h |
-| ★ | Contest (optional) | [contest/README.md](contest/README.md) | n/a | n/a |
 | ✓ | End-of-week quiz | [quiz.md](quiz.md) | n/a | 10 min |
 
-Stuck on a word? See the [glossary](theory/glossary.md).
+Stuck on a word? See the [glossary](theory/glossary.md). Stuck on a concept? See the [reference videos](videos.md).
 
 ## How the notebooks work
 
@@ -54,9 +53,9 @@ Stuck on a word? See the [glossary](theory/glossary.md).
 
 **Session 3: Indicators and backtesting (≈2 h)**
 - Indicators from scratch, then `ta` (35) → rules to signals (20) → backtesting with live **spot the bug** on a backtest missing `.shift(1)` (30) → metrics vs. buy-and-hold (25).
-- Here and there: the overfitting demo (grid search, then the next year); announce the contest; Git in 10 minutes.
+- Here and there: the overfitting demo (grid search, then the next year); Git in 10 minutes.
 
-**End of week:** 3–4 demos (5 min each) → 5-question quiz → contest results.
+**End of week:** 3–4 demos (5 min each) → 5-question quiz.
 
 ## Before Week 2
 
@@ -66,6 +65,7 @@ Stuck on a word? See the [glossary](theory/glossary.md).
 
 ## Further reading
 
+- [Reference videos](videos.md) for each Week 1 topic
 - [Kaggle Learn: Python](https://www.kaggle.com/learn/python) and [Pandas](https://www.kaggle.com/learn/pandas)
 - [Investopedia](https://www.investopedia.com) for any indicator or metric (search "Sharpe ratio", "RSI", "maximum drawdown")
 - Library docs: [yfinance](https://github.com/ranaroussi/yfinance) · [ta](https://github.com/bukosabino/ta) · [mplfinance](https://github.com/matplotlib/mplfinance)

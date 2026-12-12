@@ -5,9 +5,4 @@ matplotlib>=3.5
 yfinance>=0.2.48
 ta
 mplfinance
-tabulate          # contest leaderboard formatting
 jupyter
-# tools/ (mentors only)
-nbformat
-nbclient
-ipykernel
