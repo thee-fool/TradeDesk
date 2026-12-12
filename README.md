@@ -2,7 +2,6 @@
 
 Learning materials for the **TradeDesk** guided project: 3 weeks of concepts, then 2 weeks building a multi-agent LLM trading desk in LangGraph, on free APIs and free data.
 
-> ⚠️ Research and education only. Everything here is backtests and paper trading. Not financial advice; no real money.
 
 ## The course
 
