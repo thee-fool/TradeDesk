@@ -21,10 +21,6 @@ This strategy becomes the **quant signal** of your TradeDesk in Week 4. Build it
 - **B. Five moving-average lengths.** Pick the best on 2023–2024 only.
 - **C. Unseen year.** Run the setting chosen in B on 2025 and compare Sharpe in-sample vs. out-of-sample.
 
-## Contest (optional)
-
-Submit one `strategy(df)` function, scored on a hidden period. See [`contest/README.md`](contest/README.md).
-
 ## Submit
 
 1. **Runtime → Restart session and run all.** No errors.
@@ -39,7 +35,7 @@ Submit one `strategy(df)` function, scored on a hidden period. See [`contest/REA
 | Comparison | Table and charts include buy-and-hold for every stock; numbers are net of costs | 25% |
 | Observations | Honest, specific: which strategy won on which metric, and why you might not trust it | 20% |
 | Clarity | Readable code, functions reused across stocks, no copy-pasted blocks per ticker | 15% |
-| Stretch / contest | Bonus, not required | + |
+| Stretch | Bonus, not required | + |
 
 A strategy that **loses** to buy-and-hold, analysed honestly, scores higher than a "great" result with a look-ahead bug.
 

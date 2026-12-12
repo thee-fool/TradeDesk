@@ -162,7 +162,7 @@ The fix is to keep some data the strategy has never seen:
 1. **In-sample** (e.g. 2022–2023): explore, tune parameters.
 2. **Out-of-sample** (e.g. 2024): test the *one* chosen setting, once.
 
-If performance collapses out of sample, you fitted noise. In the notebook you'll grid-search moving-average lengths until the in-sample result looks perfect, then watch it on the next year. The Week 1 contest is scored on a **hidden period** for exactly this reason.
+If performance collapses out of sample, you fitted noise. In the notebook you'll grid-search moving-average lengths until the in-sample result looks perfect, then watch it on the next year. That's why you always judge a strategy on a period you **didn't tune it on**.
 
 Rules of thumb:
 
