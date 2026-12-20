@@ -6,3 +6,12 @@ yfinance>=0.2.48
 ta
 mplfinance
 jupyter
+# Week 2
+langchain-core
+langchain-groq
+langchain-google-genai
+pydantic>=2
+sentence-transformers
+chromadb
+requests
+beautifulsoup4

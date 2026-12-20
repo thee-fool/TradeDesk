@@ -1,0 +1,35 @@
+{
+  "note": "All companies and headlines in this file are MADE UP for practice. Using a fixed set means everyone in the course works on the same input, so results can be compared.",
+  "KSTR": {
+    "company": "Kestrel Robotics (fictional)",
+    "headlines": [
+      {"date": "2026-01-08", "title": "Kestrel Robotics expects 2026 revenue of $460-480 million, above analyst estimates"},
+      {"date": "2026-01-15", "title": "Kestrel Robotics signs five-year warehouse deal with European apparel retailer"},
+      {"date": "2026-01-22", "title": "Taiwan earthquake briefly halts production at several precision-parts makers"},
+      {"date": "2026-01-29", "title": "Kestrel's actuator supplier says deliveries will resume within two weeks after quake"},
+      {"date": "2026-02-03", "title": "Grocery chain that is Kestrel's largest customer announces review of all technology spending"},
+      {"date": "2026-02-10", "title": "New US tariffs on imported robot components take effect"},
+      {"date": "2026-02-18", "title": "Kestrel Robotics reports record fourth-quarter revenue of $121.3 million and first full-year profit"},
+      {"date": "2026-02-24", "title": "Analyst cuts Kestrel to 'hold', citing customer concentration and tariff costs"},
+      {"date": "2026-03-04", "title": "Kestrel Hub subscriptions pass 1,000 sites, company says"},
+      {"date": "2026-03-12", "title": "Larger rival cuts warehouse robot prices by 15% in push for market share"}
+    ]
+  },
+  "labelled": [
+    {"headline": "Orion Foods beats quarterly earnings estimates and raises full-year outlook", "label": "positive"},
+    {"headline": "Bluepeak Energy shares slump after regulator rejects pipeline permit", "label": "negative"},
+    {"headline": "Marlow Bank to hold annual shareholder meeting on May 14", "label": "neutral"},
+    {"headline": "Tessera Chips wins multi-year supply contract with major carmaker", "label": "positive"},
+    {"headline": "Halcyon Air cancels 3,000 flights as pilot strike enters second week", "label": "negative"},
+    {"headline": "Verdant Pharma names new chief financial officer", "label": "neutral"},
+    {"headline": "Quill Software recalls product update after security flaw exposes customer data", "label": "negative"},
+    {"headline": "Northgate Retail opens 40 new stores, ahead of its expansion plan", "label": "positive"},
+    {"headline": "Cobalt Mining says output was in line with guidance", "label": "neutral"},
+    {"headline": "Lumen Motors misses delivery targets for third straight quarter", "label": "negative"},
+    {"headline": "Arbor Health's experimental drug meets main goal in late-stage trial", "label": "positive"},
+    {"headline": "Sterling Insurance moves headquarters to a new office in the same city", "label": "neutral"},
+    {"headline": "Pioneer Telecom faces fine of $200 million over billing practices", "label": "negative"},
+    {"headline": "Riverstone Logistics doubles its dividend after record year", "label": "positive"},
+    {"headline": "Kite Media to report quarterly results next Tuesday", "label": "neutral"}
+  ]
+}

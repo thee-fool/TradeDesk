@@ -8,7 +8,7 @@ Learning materials for the **TradeDesk** guided project: 3 weeks of concepts, th
 | Week | Topic | Status |
 |---|---|---|
 | **1** | **[Python and trading basics](week1/)**: Python refresher, how markets work, pandas, indicators, honest backtesting, metrics, overfitting | ✅ ready |
-| 2 | LLMs and LangChain: prompting, structured output, tool calling, RAG over company reports | planned |
+| **2** | **[LLMs and LangChain](week2/)**: prompting, structured output, tool calling, RAG over company reports | ✅ ready |
 | 3 | AI agents with LangGraph: state, nodes, edges, bull vs. bear debate, risk veto | planned |
 | 4–5 | Final project: the TradeDesk (quant signal + agent desk), ablations, memorization test | planned |
 
@@ -18,7 +18,7 @@ It builds on [TradingAgents](https://arxiv.org/abs/2412.20138) (Xiao, Sun, Luo a
 
 ## Start here (mentees)
 
-1. Open [`week1/README.md`](week1/README.md) for the week's path.
+1. Open the week's README ([Week 1](week1/README.md), [Week 2](week2/README.md)) for the path through it.
 2. For each session: read the **theory** page, then open the **notebook** in Colab with its badge, or from Colab: *File → Open notebook → GitHub*, and paste this repo's URL.
 3. Fill in the `# TODO` cells until every check shows ✅.
 4. Do the [assignment](week1/assignment.md) and push it to **your own private repo**.
@@ -45,26 +45,27 @@ TradeDesk/
 ├── LICENSE                       # MIT (code)
 ├── LICENSE-CONTENT.md            # CC BY 4.0 (written material)
 ├── requirements.txt
-└── week1/
-    ├── README.md                 # path through the week, session plan, links
-    ├── theory/                   # read before each session
-    │   ├── 01_python_refresher.md
-    │   ├── 02_how_markets_work.md
-    │   ├── 03_pandas_for_market_data.md
-    │   ├── 04_technical_indicators.md
-    │   ├── 05_signals_backtesting_metrics.md
-    │   ├── 06_git_and_github.md
-    │   └── glossary.md
-    ├── notebooks/                # fill-in-the-blank (# TODO) versions: open these
-    │   ├── 01_python_refresher.ipynb
-    │   ├── 02_pandas_and_market_data.ipynb
-    │   ├── 03_technical_indicators.ipynb
-    │   ├── 04_backtesting.ipynb
-    │   ├── 05_week1_assignment.ipynb
-    │   └── solutions/            # complete versions (mentors keep both in sync)
-    ├── assignment.md
-    ├── quiz.md
-    └── videos.md                 # reference YouTube videos
+├── week1/
+│   ├── README.md                 # path through the week, session plan, links
+│   ├── theory/                   # read before each session
+│   │   ├── 01_python_refresher.md
+│   │   ├── 02_how_markets_work.md
+│   │   ├── 03_pandas_for_market_data.md
+│   │   ├── 04_technical_indicators.md
+│   │   ├── 05_signals_backtesting_metrics.md
+│   │   ├── 06_git_and_github.md
+│   │   └── glossary.md
+│   ├── notebooks/                # fill-in-the-blank (# TODO) versions: open these
+│   │   ├── 01_python_refresher.ipynb
+│   │   ├── 02_pandas_and_market_data.ipynb
+│   │   ├── 03_technical_indicators.ipynb
+│   │   ├── 04_backtesting.ipynb
+│   │   ├── 05_week1_assignment.ipynb
+│   │   └── solutions/            # complete versions (mentors keep both in sync)
+│   ├── assignment.md
+│   ├── quiz.md
+│   └── videos.md                 # reference YouTube videos
+└── week2/                        # same layout, plus data/ (made-up headlines and annual report)
 ```
 
 ## License
