@@ -1,6 +1,6 @@
 # Week 1 Quiz
 
-Five questions for the end-of-week check (≈10 min), on look-ahead bias, the Sharpe ratio and drawdown. Answers are folded under each question; mentors can run it live (e.g. with a poll) before revealing them. Bonus questions follow for self-study.
+Five questions for the end-of-week check (≈10 min), on look-ahead bias, the Sharpe ratio and drawdown. Answers are folded under each question: try first, then open them. Bonus questions follow for self-study.
 
 ---
 

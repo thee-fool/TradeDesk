@@ -40,22 +40,9 @@ Stuck on a word? See the [glossary](theory/glossary.md). Stuck on a concept? See
 - No internet, or Yahoo is down? `load_prices` falls back to clearly-labelled **synthetic** prices so the code still runs. The numbers then mean nothing about real stocks; rerun with internet before drawing conclusions.
 - Done = **Runtime → Restart session and run all** works top to bottom.
 
-## Session plan (for mentors)
+## Check-ins
 
-**Session 1: Python refresher (≈1.5 h)**
-- 5-min demo of the finished thing: an equity-curve chart from notebook 04.
-- Colab setup (10 min) → basics: types, lists, dicts, loops, `percent_change` (40) → `Portfolio` class (15) → reading errors + spot-the-bug (10) → biggest one-day jump (15).
-- Quick poll to find Python beginners; pair them with stronger coders in pods of 3–4.
-
-**Session 2: Pandas and the market (≈1.5 h)**
-- How the market works (20) → `yf.download`, CSV save/reload (15) → pandas essentials: `.loc`, `.pct_change`, `.cumprod`, `.rolling`, `.shift` (35) → plotting and candlesticks (15) → hands-on: best/worst day for 3 stocks.
-- Here and there: the 2010 Flash Crash story; the "up or down next?" hidden-chart game.
-
-**Session 3: Indicators and backtesting (≈2 h)**
-- Indicators from scratch, then `ta` (35) → rules to signals (20) → backtesting with live **spot the bug** on a backtest missing `.shift(1)` (30) → metrics vs. buy-and-hold (25).
-- Here and there: the overfitting demo (grid search, then the next year); Git in 10 minutes.
-
-**End of week:** 3–4 demos (5 min each) → 5-question quiz.
+**End of week:** a few of you demo your strategy (5 min each), then everyone takes the 5-question [quiz](quiz.md).
 
 ## Before Week 2
 

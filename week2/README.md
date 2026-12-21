@@ -54,24 +54,10 @@ Stuck on a word? See the [glossary](theory/glossary.md). Stuck on a concept? See
 - **Data:** `data/headlines.json` and `data/kestrel_annual_report.md` are **made up** on purpose: everyone gets the same input, and the model can't have memorised a fictional company. The assignment then uses live headlines and a real 10-K.
 - Done = **Runtime → Restart session and run all** works top to bottom.
 
-## Session plan (for mentors)
+## Check-ins
 
-**Session 1: Talking to an LLM, prompting (≈1.5 h)**
-- 5-min demo of the finished thing: the RAG bot answering a Kestrel question with citations, then "Not in the document." for the CEO's salary.
-- How LLMs work, no math (20) → key setup in Colab Secrets, everyone gets `✅ Model ready` (10) → first call, tokens, budget maths (10) → temperature (10) → 🐞 **spot the bug: the made-up price** (10) → system/user messages, zero-shot vs. few-shot, measured on labelled headlines (25) → caching (10) → fix-a-bad-prompt in pods (10).
-- Here and there: run the same prompt on two models (Groq vs. Gemini) and compare.
-
-**Session 2: Structured output, LangChain and tools (≈1.5 h)**
-- Pydantic and `NewsReport` (10) → `extract_json` and validate-and-retry (15) → `with_structured_output` (5) → 🐞 **valid JSON, invented content** (10) → templates and chains (15) → 🐞 **the model does RSI in its head** (5) → tools, `AS_OF` and the tool loop (30).
-- Here and there: connect `AS_OF` back to Week 1's `.shift(1)`; count the API calls a 1-year, 5-stock backtest would need.
-
-**Session 3: RAG (≈2 h)**
-- Closed-book question first (5) → sections and chunking (20) → embeddings and cosine similarity (15) → retrieval (15) → prompts with citations and "Not in the document." (20) → Chroma (10) → 🐞 **retrieval misses** with tiny chunks (10) → start the assignment together, 10-K download working for everyone (15).
-- Here and there: open the cited chunk and check one answer by hand, live.
-
-**Mid-week check-in (≈30 min):** everyone shows their `news_analyst` output for KSTR and one 10-K answer with its citation.
-
-**End of week:** 3–4 demos (5 min each) → 5-question quiz.
+- **Mid-week:** show your `news_analyst` output for KSTR and one 10-K answer with its citation.
+- **End of week:** a few of you demo your agents (5 min each), then everyone takes the 5-question [quiz](quiz.md).
 
 ## Before Week 3
 

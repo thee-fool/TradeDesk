@@ -16,7 +16,7 @@ The end goal: a desk where a **rule-based strategy** (built in Week 1) suggests 
 
 It builds on [TradingAgents](https://arxiv.org/abs/2412.20138) (Xiao, Sun, Luo and Wang, 2024; [code](https://github.com/TauricResearch/TradingAgents)).
 
-## Start here (mentees)
+## Start here
 
 1. Open the week's README ([Week 1](week1/README.md), [Week 2](week2/README.md)) for the path through it.
 2. For each session: read the **theory** page, then open the **notebook** in Colab with its badge, or from Colab: *File → Open notebook → GitHub*, and paste this repo's URL.
@@ -46,7 +46,7 @@ TradeDesk/
 ├── LICENSE-CONTENT.md            # CC BY 4.0 (written material)
 ├── requirements.txt
 ├── week1/
-│   ├── README.md                 # path through the week, session plan, links
+│   ├── README.md                 # path through the week, check-ins, links
 │   ├── theory/                   # read before each session
 │   │   ├── 01_python_refresher.md
 │   │   ├── 02_how_markets_work.md
@@ -61,7 +61,7 @@ TradeDesk/
 │   │   ├── 03_technical_indicators.ipynb
 │   │   ├── 04_backtesting.ipynb
 │   │   ├── 05_week1_assignment.ipynb
-│   │   └── solutions/            # complete versions (mentors keep both in sync)
+│   │   └── solutions/            # complete versions: try first, then compare
 │   ├── assignment.md
 │   ├── quiz.md
 │   └── videos.md                 # reference YouTube videos
