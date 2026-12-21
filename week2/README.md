@@ -47,7 +47,10 @@ Stuck on a word? See the [glossary](theory/glossary.md). Stuck on a concept? See
 - **Most checks don't use the model.** They test your code with fixed inputs or a fake "scripted" model, so they're free, instant and give the same result every time. Cells that call the real model need your key.
 - LLM answers vary from run to run, so your outputs won't match a classmate's word for word. That's expected; the checks test structure, not wording.
 - The model is chosen in **one place**, the setup cell (`PROVIDER`, `GROQ_MODEL`, `GEMINI_MODEL`). Free models change often: if you get a "model not found" or "decommissioned" error, pick a current one from [console.groq.com/docs/models](https://console.groq.com/docs/models) and change that line.
-- Hit `429 Too Many Requests`? You're over the free rate limit. Wait a minute, use a smaller model (`llama-3.1-8b-instant`), and use the cache from notebook 01.
+- **Free limits are tight:** on Groq's free plan, `openai/gpt-oss-20b` allows about **100 requests per day** (December 2026). Working through all five notebooks once takes roughly 70. So:
+  - re-run single cells, not *Run all* over and over (the setup cell caches answers for the session, so re-running a cell is free until you restart);
+  - hit `429 ... requests per day (RPD)`? Each model has its **own** daily limit: set `GROQ_MODEL = "openai/gpt-oss-120b"` or `"qwen/qwen3.8-27b"` in the setup cell, or `PROVIDER = "gemini"`;
+  - hit a per-*minute* limit? Wait a minute and run the cell again.
 - **Data:** `data/headlines.json` and `data/kestrel_annual_report.md` are **made up** on purpose: everyone gets the same input, and the model can't have memorised a fictional company. The assignment then uses live headlines and a real 10-K.
 - Done = **Runtime → Restart session and run all** works top to bottom.
 

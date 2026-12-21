@@ -46,6 +46,8 @@ At each step the model has a probability for every possible next token. **Temper
 
 TradeDesk uses low temperature so the same inputs give (nearly) the same decision. Even at 0, outputs can differ slightly between runs, so in Week 5 every experiment is run several times and reported as mean ± std.
 
+**Reasoning models.** Some models (like `gpt-oss`, our default on Groq) write hidden "thinking" before the answer. It often helps on multi-step problems, but it costs output tokens (`usage_metadata` shows them as `reasoning`), and with too much thinking the model can run out of room before answering at all. The notebooks set `reasoning_effort="low"` to keep it short. The thinking is also revealing: in notebook 01 you can watch a model write *"quick guess"* in its reasoning and then state the number with full confidence.
+
 ## 1.4 Why LLMs make things up ("hallucinate")
 
 The model is always trying to produce a likely continuation. When it doesn't know, the most likely continuation is usually **a confident-sounding answer**, not "I don't know". So it invents:
