@@ -1,0 +1,259 @@
+{
+ "note": "All scenarios, headlines and prices are MADE UP for practice. Each scenario lists headlines dated AFTER its decision date on purpose: a correct desk must never see them.",
+ "scenarios": [
+  {
+   "id": "S1",
+   "title": "A calm uptrend",
+   "ticker": "KSTR",
+   "company": "Kestrel Robotics",
+   "about": "Makes robots for warehouses and farms, plus fleet software (Kestrel Hub).",
+   "as_of": "2026-03-06",
+   "next_earnings": "2026-04-22",
+   "quant_signal": {
+    "strategy": "SMA 20/50 trend rule",
+    "action": "BUY",
+    "proposed_size": 0.05,
+    "reason": "The 20-day average is above the 50-day average."
+   },
+   "portfolio": {
+    "equity": 101500,
+    "peak_equity": 103000
+   },
+   "headlines": [
+    {
+     "date": "2026-02-10",
+     "title": "New US tariffs on imported robot components take effect"
+    },
+    {
+     "date": "2026-02-18",
+     "title": "Kestrel Robotics reports record fourth-quarter revenue of $121.3 million and first full-year profit"
+    },
+    {
+     "date": "2026-02-24",
+     "title": "Analyst cuts Kestrel to 'hold', citing customer concentration and tariff costs"
+    },
+    {
+     "date": "2026-03-04",
+     "title": "Kestrel Hub subscriptions pass 1,000 sites, company says"
+    },
+    {
+     "date": "2026-03-05",
+     "title": "Kestrel wins $18 million order to automate three cold-storage warehouses"
+    },
+    {
+     "date": "2026-03-12",
+     "title": "Larger rival cuts warehouse robot prices by 15% in push for market share"
+    }
+   ],
+   "expected": {
+    "decision": "TAKE",
+    "why": "Trend and news both point up; no earnings soon; the size is within limits. The analyst downgrade and tariffs are worth a smaller size at most."
+   },
+   "sample_reports": {
+    "technical": {
+     "analyst": "technical",
+     "stance": "bullish",
+     "confidence": 0.52,
+     "key_points": [
+      "SMA 20 is above SMA 50 (66.65 vs 65.09)",
+      "RSI 14 is 67.4",
+      "20-day return +16.9%"
+     ],
+     "summary": "Trend up, RSI 67."
+    },
+    "news": {
+     "analyst": "news",
+     "stance": "bullish",
+     "confidence": 0.65,
+     "key_points": [
+      "Record Q4 revenue and first full-year profit",
+      "Kestrel Hub passed 1,000 sites",
+      "$18 million cold-storage order",
+      "Analyst downgrade to 'hold' on customer concentration and tariffs"
+     ],
+     "summary": "Mostly positive news on growth and orders, with tariff and customer-concentration worries in the background."
+    },
+    "report": {
+     "analyst": "report",
+     "stance": "neutral",
+     "confidence": 0.5,
+     "key_points": [
+      "2026 guidance of $460-480 million assumes tariffs stay as they are and the actuator supplier delivers",
+      "Largest customer is 23% of revenue, top five 47%",
+      "Single actuator supplier in Taiwan; about eight weeks of inventory"
+     ],
+     "summary": "A growing business with two big concentration risks: one customer and one supplier."
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "title": "Bad news the chart hasn't seen yet",
+   "ticker": "KSTR",
+   "company": "Kestrel Robotics",
+   "about": "Makes robots for warehouses and farms, plus fleet software (Kestrel Hub).",
+   "as_of": "2026-04-07",
+   "next_earnings": "2026-04-22",
+   "quant_signal": {
+    "strategy": "SMA 20/50 trend rule",
+    "action": "BUY",
+    "proposed_size": 0.05,
+    "reason": "The 20-day average is above the 50-day average."
+   },
+   "portfolio": {
+    "equity": 104800,
+    "peak_equity": 106000
+   },
+   "headlines": [
+    {
+     "date": "2026-03-12",
+     "title": "Larger rival cuts warehouse robot prices by 15% in push for market share"
+    },
+    {
+     "date": "2026-03-19",
+     "title": "Kestrel shares hit record high as Hub growth impresses investors"
+    },
+    {
+     "date": "2026-04-01",
+     "title": "Kestrel's largest customer plans to move half of its robot orders to a rival from July, people familiar say"
+    },
+    {
+     "date": "2026-04-06",
+     "title": "Fire at Hsinchu parts plant halts output of precision actuators; restart date unclear"
+    },
+    {
+     "date": "2026-04-07",
+     "title": "Kestrel says it is 'assessing the impact' of supplier fire and holds about eight weeks of inventory"
+    },
+    {
+     "date": "2026-04-09",
+     "title": "Kestrel cuts 2026 revenue outlook to $390-410 million; shares fall 18%"
+    }
+   ],
+   "expected": {
+    "decision": "SKIP",
+    "why": "The chart still says BUY, but the news hits both big risks from the annual report at once: the largest customer (23% of revenue) and the single actuator supplier."
+   },
+   "sample_reports": {
+    "technical": {
+     "analyst": "technical",
+     "stance": "bullish",
+     "confidence": 0.72,
+     "key_points": [
+      "SMA 20 is above SMA 50 (72.90 vs 68.51)",
+      "RSI 14 is 66.9",
+      "20-day return +10.6%"
+     ],
+     "summary": "Trend up, RSI 67."
+    },
+    "news": {
+     "analyst": "news",
+     "stance": "bearish",
+     "confidence": 0.8,
+     "key_points": [
+      "Largest customer plans to move half its orders to a rival",
+      "Fire halts the actuator supplier; restart date unclear",
+      "Rival cut prices by 15%"
+     ],
+     "summary": "Two serious hits in one week: a key customer leaving and the only actuator supplier stopped."
+    },
+    "report": {
+     "analyst": "report",
+     "stance": "bearish",
+     "confidence": 0.7,
+     "key_points": [
+      "Largest customer is 23% of revenue and can cut orders with 90 days' notice",
+      "Every robot uses actuators from one supplier; about eight weeks of inventory",
+      "A second supplier would take 12-18 months to qualify"
+     ],
+     "summary": "The annual report names exactly these two risks as the most serious ones."
+    }
+   }
+  },
+  {
+   "id": "S3",
+   "title": "The day before earnings",
+   "ticker": "KSTR",
+   "company": "Kestrel Robotics",
+   "about": "Makes robots for warehouses and farms, plus fleet software (Kestrel Hub).",
+   "as_of": "2026-04-21",
+   "next_earnings": "2026-04-22",
+   "quant_signal": {
+    "strategy": "RSI rebound rule",
+    "action": "BUY",
+    "proposed_size": 0.12,
+    "reason": "RSI 14 crossed back above 30 after a sharp fall."
+   },
+   "portfolio": {
+    "equity": 99000,
+    "peak_equity": 106000
+   },
+   "headlines": [
+    {
+     "date": "2026-04-09",
+     "title": "Kestrel cuts 2026 revenue outlook to $390-410 million; shares fall 18%"
+    },
+    {
+     "date": "2026-04-14",
+     "title": "Kestrel says actuator supplier expects a partial restart in May"
+    },
+    {
+     "date": "2026-04-16",
+     "title": "Short interest in Kestrel climbs to a record"
+    },
+    {
+     "date": "2026-04-20",
+     "title": "Kestrel to report first-quarter results on April 22"
+    },
+    {
+     "date": "2026-04-21",
+     "title": "Kestrel shares bounce 4% as some analysts call the sell-off 'overdone'"
+    },
+    {
+     "date": "2026-04-22",
+     "title": "Kestrel first-quarter revenue misses estimates and company withdraws 2026 outlook; shares drop 11%"
+    }
+   ],
+   "expected": {
+    "decision": "SKIP",
+    "why": "Risk rules veto it: earnings are tomorrow, and 12% is above the 10% position limit. No model needs to be asked."
+   },
+   "sample_reports": {
+    "technical": {
+     "analyst": "technical",
+     "stance": "bearish",
+     "confidence": 0.47,
+     "key_points": [
+      "SMA 20 is below SMA 50 (66.80 vs 67.81)",
+      "RSI 14 is 31.5",
+      "20-day return -23.2%"
+     ],
+     "summary": "Trend down, RSI 32."
+    },
+    "news": {
+     "analyst": "news",
+     "stance": "bearish",
+     "confidence": 0.6,
+     "key_points": [
+      "Outlook cut to $390-410 million",
+      "Partial supplier restart expected in May",
+      "Record short interest",
+      "Q1 results due April 22"
+     ],
+     "summary": "Still mostly bad news, with a small hope from the supplier restart; results tomorrow could move the stock a lot."
+    },
+    "report": {
+     "analyst": "report",
+     "stance": "bearish",
+     "confidence": 0.6,
+     "key_points": [
+      "Single actuator supplier; about eight weeks of inventory",
+      "Largest customer is 23% of revenue",
+      "$150 million of convertible notes due 2029"
+     ],
+     "summary": "The supplier risk from the annual report has now happened."
+    }
+   }
+  }
+ ]
+}

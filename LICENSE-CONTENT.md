@@ -11,7 +11,7 @@ This covers:
 - the theory pages in `week1/theory/`, `week2/theory/` and later weeks,
 - the READMEs, assignments, quizzes and video lists of every week,
 - the Markdown (text) cells of the notebooks,
-- the made-up practice data in `week2/data/` (headlines and the fictional Kestrel Robotics report).
+- the made-up practice data in `week2/data/` and `week3/data/` (headlines, prices, decision days and the fictional Kestrel Robotics report).
 
 You are free to **share** (copy and redistribute the material in any medium or format) and
 **adapt** (remix, transform and build upon it) for any purpose, even commercially, as long as you

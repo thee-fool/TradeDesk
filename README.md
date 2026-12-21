@@ -9,7 +9,7 @@ Learning materials for the **TradeDesk** guided project: 3 weeks of concepts, th
 |---|---|---|
 | **1** | **[Python and trading basics](week1/)**: Python refresher, how markets work, pandas, indicators, honest backtesting, metrics, overfitting | ✅ ready |
 | **2** | **[LLMs and LangChain](week2/)**: prompting, structured output, tool calling, RAG over company reports | ✅ ready |
-| 3 | AI agents with LangGraph: state, nodes, edges, bull vs. bear debate, risk veto | planned |
+| **3** | **[AI agents with LangGraph](week3/)**: state, nodes, edges, analyst team, bull vs. bear debate, risk veto | ✅ ready |
 | 4–5 | Final project: the TradeDesk (quant signal + agent desk), ablations, memorization test | planned |
 
 The end goal: a desk where a **rule-based strategy** (built in Week 1) suggests trades, and a team of LLM agents (analysts, bull and bear researchers, trader, risk team, fund manager) decides whether to **take, skip or resize** each one. Then two honest questions: does the agent layer beat the plain strategy, and does it still work when company names and dates are hidden (or is the LLM just remembering)?
@@ -18,7 +18,7 @@ It builds on [TradingAgents](https://arxiv.org/abs/2412.20138) (Xiao, Sun, Luo a
 
 ## Start here
 
-1. Open the week's README ([Week 1](week1/README.md), [Week 2](week2/README.md)) for the path through it.
+1. Open the week's README ([Week 1](week1/README.md), [Week 2](week2/README.md), [Week 3](week3/README.md)) for the path through it.
 2. For each session: read the **theory** page, then open the **notebook** in Colab with its badge, or from Colab: *File → Open notebook → GitHub*, and paste this repo's URL.
 3. Fill in the `# TODO` cells until every check shows ✅.
 4. Do the [assignment](week1/assignment.md) and push it to **your own private repo**.
@@ -65,7 +65,8 @@ TradeDesk/
 │   ├── assignment.md
 │   ├── quiz.md
 │   └── videos.md                 # reference YouTube videos
-└── week2/                        # same layout, plus data/ (made-up headlines and annual report)
+├── week2/                        # same layout, plus data/ (made-up headlines and annual report)
+└── week3/                        # same layout, plus data/ (made-up prices and decision days)
 ```
 
 ## License

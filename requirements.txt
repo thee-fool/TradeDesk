@@ -15,3 +15,6 @@ sentence-transformers
 chromadb
 requests
 beautifulsoup4
+# Week 3
+langgraph>=1.0
+langchain>=1.0
